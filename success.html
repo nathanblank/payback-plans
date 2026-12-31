@@ -21,10 +21,13 @@
   <main class="wrap">
     <section class="hero">
       <p class="kicker">Payment received</p>
-      <h1>Check your email</h1>
-      <p class="lede">Stripe sends the receipt to the buyer email. The PDF follows from the support email on that receipt. Day 0 is the purchase date on the receipt.</p>
-      <p>Read the refund policy in the PDF before you start. Keep the order ID for the proof photos.</p>
+      <h1>Download your PDF</h1>
+      <p class="lede" id="download-status">Checking the payment. The download links will appear here.</p>
+      <ul id="download-list"></ul>
+      <p>Stripe also emails the receipt. Day 0 is the purchase date on that receipt. Keep the order ID for the proof photos.</p>
+      <p>Read the refund policy in the PDF before you start.</p>
       <p><a href="refund.html">Refund policy</a></p>
+      <script src="success.js"></script>
     </section>
   </main>
 

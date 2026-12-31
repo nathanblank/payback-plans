@@ -172,3 +172,12 @@ footer.site {
   padding: 12px 14px;
   margin: 16px 0;
 }
+
+#download-list {
+  padding-left: 1.2em;
+}
+
+#download-list a {
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+  font-weight: 700;
+}
